@@ -8,5 +8,6 @@ namespace Zoo_Management_System.Interfaces
 {
     public interface IFeedable
     {
+        void Feed();
     }
 }
