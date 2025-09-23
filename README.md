@@ -1,14 +1,34 @@
 # Zoo_Management_System
 
 ## Description
-A simple C# zoo management system demonstrating OOP principles and SOLID design.  
-Supports different animal types: Lion, Parrot, Snake.  
+A simple C# zoo management system that demonstrates OOP principles and SOLID design.  
+Supports multiple animal types: **Lion**, **Parrot**, and **Snake**.  
 
 ## Features
-- Abstraction & Inheritance (`Animal` base class)  
-- Polymorphism (`MakeSound` method)  
-- Encapsulation (private properties with getters/setters)  
-- Interface `IFeedable` for feedable animals
+- **Abstraction & Inheritance**: `Animal` is an abstract base class for all animals.  
+- **Polymorphism**: Each animal overrides the `MakeSound()` method, returning a unique sound.  
+- **Encapsulation**: Properties use private fields with getters/setters.  
+- **Interface Segregation**: `IFeedable` defines the feeding behavior for feedable animals.  
+
+## Example Usage
+```csharp
+List<Animal> zoo = new List<Animal>
+{
+    new Lion("Simba", 5, true),
+    new Parrot("Polly", 2),
+    new Snake("Nagini", 4, true)
+};
+
+foreach (var animal in zoo)
+{
+    Console.WriteLine($"{animal.Name} says: {animal.MakeSound()}");
+}
+
+foreach (var animal in zoo.OfType<IFeedable>())
+{
+    animal.Feed();
+}
+
 
   
-<img width="963" height="315" alt="image" src="https://github.com/user-attachments/assets/7a7e9a88-4ebe-4e93-82e8-47f9a26fece6" />
+<img width="963" height="315" alt="image" src="https://github.com/user-attachments/assets/608086b4-757a-4c06-be94-b1efbdfa7611" />
