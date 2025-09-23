@@ -18,10 +18,7 @@ namespace Zoo_Management_System.Animals
         }
 
 
-        public override void MakeSound()
-        {
-            Console.WriteLine($"{Name} (Lion): Roar!");
-        }
+        public override string MakeSound() => "Roar";
 
 
         public void Feed()

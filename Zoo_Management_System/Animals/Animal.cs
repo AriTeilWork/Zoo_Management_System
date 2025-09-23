@@ -39,6 +39,6 @@ namespace Zoo_Management_System.Animals
         }
 
 
-        public abstract void MakeSound();
+        public abstract string MakeSound();
     }
 }

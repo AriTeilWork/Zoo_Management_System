@@ -24,14 +24,7 @@ namespace Zoo_Management_System.Animals
         }
 
 
-        public override void MakeSound()
-        {
-            Console.WriteLine($"{Name} (Parrot): Squawk!");
-            if (Vocabulary.Count > 0)
-            {
-                Console.WriteLine($"Also can say: {string.Join(", ", Vocabulary)}");
-            }
-        }
+        public override string MakeSound() => "Squawk";
 
 
         public void Feed()

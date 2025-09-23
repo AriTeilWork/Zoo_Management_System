@@ -17,11 +17,7 @@ namespace Zoo_Management_System.Animals
             IsVenomous = isVenomous;
         }
 
-
-        public override void MakeSound()
-        {
-            Console.WriteLine($"{Name} (Snake): Hiss!");
-        }
+        public override string MakeSound() => "Hiss";
 
 
         public void Feed()

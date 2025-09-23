@@ -10,28 +10,15 @@ namespace Zoo_Management_System
     {
         static void Main(string[] args)
         {
-            List<Animal> zoo = new List<Animal>
-            {
-                new Lion("Simba", 5, true),
-                new Parrot("Polly", 2),
-                new Snake("Kaa", 4, true)
-            };
+            List<Animal> zoo = new List<Animal>();
+            zoo.Add(new Lion("Simba", 5, true));
+            zoo.Add(new Parrot("Polly", 2));
+            zoo.Add(new Snake("Nagini", 4, true));
 
             foreach (var animal in zoo)
             {
-                animal.MakeSound();
+                Console.WriteLine($"{animal.Name} says: {animal.MakeSound()}");
             }
-
-            Console.WriteLine("--- Feeding Animals ---");
-            foreach (var animal in zoo.OfType<IFeedable>())
-            {
-                animal.Feed();
-            }
-
-            var parrot = zoo[1] as Parrot;
-            parrot?.LearnWord("Hello");
-            parrot?.LearnWord("Bye");
-            parrot?.MakeSound();
         }
     }
 }
