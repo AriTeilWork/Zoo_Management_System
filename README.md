@@ -30,5 +30,5 @@ foreach (var animal in zoo.OfType<IFeedable>())
 }
 
 
-  
-<img width="963" height="315" alt="image" src="https://github.com/user-attachments/assets/608086b4-757a-4c06-be94-b1efbdfa7611" />
+<img width="963" height="315" alt="image" src="https://github.com/user-attachments/assets/67750358-9a22-4642-ab85-ac657c6f4e5d" />
+
