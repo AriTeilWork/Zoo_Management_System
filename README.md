@@ -1,8 +1,10 @@
 # Zoo_Management_System
 
 ## Description
-A simple C# zoo management system that demonstrates OOP principles and SOLID design.  
-Supports multiple animal types: **Lion**, **Parrot**, and **Snake**.  
+
+I built this small C# (.NET 8) console app to show how basic object-oriented programming and SOLID principles work in practice. The zoo has a lion, a parrot, and a snake, each with its own sound and feeding behavior.
+
+Feel free to use it as a learning example. I hope it helps if you're getting started with classes and interfaces.
 
 ## Features
 - **Abstraction & Inheritance**: `Animal` is an abstract base class for all animals.  
